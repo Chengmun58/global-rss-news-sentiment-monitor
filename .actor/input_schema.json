@@ -1,0 +1,49 @@
+{
+  "title": "Global News & Sentiment Aggregator Input",
+  "description": "Select news categories, add optional Google News search topics or custom RSS/Atom feed URLs, and filter by keywords or sentiment.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "categories": {
+      "title": "Built-in News Categories",
+      "type": "array",
+      "description": "Choose from: finance, tech, crypto.",
+      "default": ["finance", "tech", "crypto"],
+      "prefill": ["finance", "tech", "crypto"],
+      "editor": "stringList"
+    },
+    "googleNewsQueries": {
+      "title": "Google News Search Queries (Optional)",
+      "type": "array",
+      "description": "Fetch live Google News RSS results for any company, stock ticker, or topic (e.g. 'Nvidia AI', 'Bitcoin ETF', 'Malaysia economy').",
+      "default": [],
+      "prefill": [],
+      "editor": "stringList"
+    },
+    "customFeeds": {
+      "title": "Custom RSS / Atom Feed URLs (Optional)",
+      "type": "array",
+      "description": "Add any additional public RSS or Atom feed URLs to aggregate and sentiment-score.",
+      "default": [],
+      "prefill": [],
+      "editor": "stringList"
+    },
+    "keywords": {
+      "title": "Keyword Filter (Optional)",
+      "type": "array",
+      "description": "If provided, only return articles matching at least one keyword (case-insensitive).",
+      "default": [],
+      "prefill": [],
+      "editor": "stringList"
+    },
+    "maxResults": {
+      "title": "Maximum Articles",
+      "type": "integer",
+      "description": "Maximum number of deduplicated, newest-first news articles returned.",
+      "default": 40,
+      "prefill": 40,
+      "minimum": 1,
+      "maximum": 300
+    }
+  }
+}

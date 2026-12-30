@@ -1,0 +1,14 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output schema of Global News & Sentiment Aggregator",
+  "description": "Deduplicated breaking news items with deterministic sentiment labels and scores saved to the default dataset.",
+  "type": "object",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "News & Sentiment Feed",
+      "description": "Dataset items containing title, summary, source, category, sentiment label/score, and article link.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

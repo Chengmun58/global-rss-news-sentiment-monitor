@@ -1,0 +1,39 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "category": { "type": "string", "title": "Category" },
+      "source": { "type": "string", "title": "Source" },
+      "title": { "type": "string", "title": "Headline" },
+      "summary": { "type": "string", "title": "Summary" },
+      "sentiment": { "type": "string", "title": "Sentiment" },
+      "sentimentScore": { "type": "number", "title": "Score (-1 to +1)" },
+      "publishedAtUtc": { "type": "string", "title": "Published (UTC)" },
+      "url": { "type": "string", "title": "Article URL" },
+      "scrapedAtUtc": { "type": "string", "title": "Scraped At (UTC)" }
+    },
+    "required": ["category", "source", "title", "sentiment", "sentimentScore", "url"]
+  },
+  "views": {
+    "overview": {
+      "title": "News & Sentiment Overview",
+      "transformation": {
+        "fields": ["category", "source", "sentiment", "sentimentScore", "title", "publishedAtUtc", "url"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "category": { "label": "Category", "format": "text" },
+          "source": { "label": "Source", "format": "text" },
+          "sentiment": { "label": "Sentiment", "format": "text" },
+          "sentimentScore": { "label": "Score", "format": "number" },
+          "title": { "label": "Headline", "format": "text" },
+          "publishedAtUtc": { "label": "Published", "format": "text" },
+          "url": { "label": "Link", "format": "link" }
+        }
+      }
+    }
+  }
+}
