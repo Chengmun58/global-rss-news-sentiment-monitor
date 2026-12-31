@@ -1,4 +1,6 @@
-# Global Finance, Tech & Crypto News + Sentiment Aggregator
+# Financial, Tech & Crypto News Scraper + Sentiment API
+
+<p align="left"><img src="https://chengmun58.github.io/pulselab-studio-portfolio/icons/news-sentiment.png" alt="Financial, Tech & Crypto News Scraper + Sentiment API" width="72" height="72" style="border-radius:14px;" /></p>
 
 Fast, zero-API-key breaking news intelligence feed that aggregates, deduplicates, filters, and sentiment-scores global headlines across **Finance, Tech/AI, Crypto, live Google News search queries, and custom RSS/Atom feeds**.
 
@@ -51,5 +53,5 @@ for news in client.dataset(run["defaultDatasetId"]).iterate_items():
 ```
 
 ## Pricing & FAQ
-- **Pay-Per-Event:** `$0.005` per run start + `$0.002` per article (`$2` per 1,000 deduplicated, sentiment-scored headlines). Zero API keys and zero proxy fees.
+- **Zero Start Fee (Pay-Per-Result):** `$0.00` start fee + `$0.0015` per deduplicated, sentiment-scored article (`$1.50` per 1,000 headlines). Built-in `$2` default max-charge safety cap, zero API keys, and zero proxy fees.
 - **MCP AI Agent Ready:** Ships with full input, output, and dataset schemas so trading bots, daily newsletter generators, and AI research agents can fetch fresh market sentiment in ~3 seconds.

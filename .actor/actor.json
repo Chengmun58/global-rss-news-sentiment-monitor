@@ -1,7 +1,7 @@
 {
   "actorSpecification": 1,
   "name": "global-rss-news-sentiment-monitor",
-  "title": "Global Finance, Tech & Crypto News + Sentiment Aggregator",
+  "title": "Financial, Tech & Crypto News Scraper + Sentiment API",
   "description": "Aggregate, deduplicate, filter, and sentiment-score breaking global news across Finance, Tech/AI, Crypto, Google News search queries, and custom RSS/Atom feeds. Zero API keys, zero proxy cost, MCP & n8n ready.",
   "version": "1.0",
   "buildTag": "latest",
